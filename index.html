@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Delicate Detailing — premium car detailing across the Czech Republic." />
+  <title>Delicate Detailing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Delicate Detailing">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 C 9 11, 5 17, 5 22 a 11 11 0 0 0 22 0 C 27 17, 23 11, 16 2 Z" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <path d="M11 18 C 11 14, 13 12, 16 12" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+        </svg>
+        <span class="logo__text">
+          <span class="logo__primary">Delicate</span>
+          <span class="logo__secondary">Detailing</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#about"      data-i18n="nav.about">About</a></li>
+          <li><a href="#services"   data-i18n="nav.services">Services</a></li>
+          <li><a href="#calculator" data-i18n="nav.calculator">Calculator</a></li>
+          <li><a href="#loyalty"    data-i18n="nav.loyalty">Loyalty</a></li>
+          <li><a href="#gallery"    data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#faq"        data-i18n="nav.faq">FAQ</a></li>
+          <li><a href="#contact"    data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__controls">
+        <div class="lang" id="lang">
+          <button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <span id="langCurrent">EN</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang__menu" role="listbox" id="langMenu">
+            <li role="option" data-lang="en"><span class="lang__code">EN</span><span data-i18n="lang.en">English</span></li>
+            <li role="option" data-lang="cs"><span class="lang__code">CS</span><span data-i18n="lang.cs">Čeština</span></li>
+            <li role="option" data-lang="ru"><span class="lang__code">RU</span><span data-i18n="lang.ru">Русский</span></li>
+            <li role="option" data-lang="uk"><span class="lang__code">UK</span><span data-i18n="lang.uk">Українська</span></li>
+          </ul>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun"  viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="M4.5 4.5l2 2"/><path d="M17.5 17.5l2 2"/><path d="M4.5 19.5l2-2"/><path d="M17.5 6.5l2-2"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 a 6.5 6.5 0 0 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__eyebrow" data-i18n="hero.eyebrow">Premium car detailing · Czech Republic</div>
+      <h1 class="hero__title">
+        <span data-i18n="hero.titleA">Crafted with the</span>
+        <span class="accent" data-i18n="hero.titleB">precision</span>
+        <span data-i18n="hero.titleC">your car deserves</span>
+      </h1>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">From a quick rinse to museum-grade detailing — done by people who own and love premium cars.</p>
+      <div class="hero__actions">
+        <a href="#services" class="btn btn--primary" data-i18n="hero.ctaPrimary">Explore services</a>
+        <a href="#calculator" class="btn btn--ghost" data-i18n="hero.ctaSecondary">Estimate visit</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><div class="stat__num">5</div><div class="stat__lbl" data-i18n="hero.stat1">Cities served</div></div>
+        <div class="stat"><div class="stat__num">9</div><div class="stat__lbl" data-i18n="hero.stat2">Service tiers</div></div>
+        <div class="stat"><div class="stat__num">100%</div><div class="stat__lbl" data-i18n="hero.stat3">Hand-finished</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container about__grid">
+      <div class="about__content">
+        <div class="eyebrow" data-i18n="about.eyebrow">About us</div>
+        <h2 class="section__title" data-i18n="about.title">Detailing built around your comfort</h2>
+        <p data-i18n="about.p1">We're a detailing studio focused on giving you the most comfortable experience possible. We come to you, we work carefully, and we treat every car like our own.</p>
+        <p data-i18n="about.p2">Our team owns and drives Audi and Porsche — we understand what it means to preserve materials, protect finishes, and use the right products for the job. Every detailer is trained against our internal manuals to the highest standards.</p>
+        <ul class="about__features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="about.f1">Two-bucket hand wash, never automated brushes</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="about.f2">Premium pH-neutral chemistry on every surface</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="about.f3">Detailers trained from our internal methodology</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="about.f4">We come to your home — bring your own coffee</span>
+          </li>
+        </ul>
+      </div>
+
+      <aside class="about__cities">
+        <h3 data-i18n="about.citiesTitle">Where we operate</h3>
+        <p class="muted" data-i18n="about.citiesSub">Branches in five Czech cities, plus mobile service to your address.</p>
+        <ul class="cities">
+          <li><span class="cities__dot"></span>Praha</li>
+          <li><span class="cities__dot"></span>Brno</li>
+          <li><span class="cities__dot"></span>Liberec</li>
+          <li><span class="cities__dot"></span>Plzeň</li>
+          <li><span class="cities__dot"></span>České Budějovice</li>
+        </ul>
+        <div class="callout">
+          <div class="callout__title" data-i18n="about.homeTitle">Mobile service</div>
+          <p data-i18n="about.homeText">We can detail your car at home. We just need access to water (preferable) and electricity (mandatory).</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section__head">
+        <div class="eyebrow" data-i18n="services.eyebrow">Services</div>
+        <h2 class="section__title" data-i18n="services.title">Three tiers, three categories</h2>
+        <p class="section__sub" data-i18n="services.sub">Pick how deep we go: a quick refresh, a proper hand wash, or a full studio-grade detail.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" data-tab="exterior" role="tab" aria-selected="true" data-i18n="services.tabExterior">Exterior</button>
+        <button class="tab" data-tab="interior" role="tab" aria-selected="false" data-i18n="services.tabInterior">Interior</button>
+        <button class="tab" data-tab="combo"    role="tab" aria-selected="false" data-i18n="services.tabCombo">Combo</button>
+      </div>
+
+      <!-- Exterior -->
+      <div class="cards is-active" data-panel="exterior">
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--eco" data-i18n="badge.eco">Eco</span>
+            <h3 class="card__title" data-i18n="svc.extEcoT">Exterior Eco</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.extEcoD">A budget-friendly rinse to knock dirt off the body. Quick, simple, honest.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.extEcoL1">Pre-rinse with foam cannon</li>
+            <li data-i18n="svc.extEcoL2">Body rinse with pressure washer</li>
+            <li data-i18n="svc.extEcoL3">Light glass and mirror wipe</li>
+            <li data-i18n="svc.extEcoL4">Quick body towel-dry</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">490</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card__head">
+            <span class="badge badge--pro" data-i18n="badge.pro">Pro</span>
+            <h3 class="card__title" data-i18n="svc.extProT">Exterior Pro</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.extProD">Active foam, two-bucket hand wash, wheels and tires done right.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.extProL1">Pre-wash with active snow foam</li>
+            <li data-i18n="svc.extProL2">Two-bucket hand wash with pH-neutral shampoo</li>
+            <li data-i18n="svc.extProL3">Wheel cleaning by hand and tire dressing</li>
+            <li data-i18n="svc.extProL4">Glass, mirrors, door shuts</li>
+            <li data-i18n="svc.extProL5">Microfiber towel dry</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">1 290</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--primary btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--max" data-i18n="badge.max">Max</span>
+            <h3 class="card__title" data-i18n="svc.extMaxT">Exterior Max</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.extMaxD">Studio-grade decontamination and protection — paint that feels new again.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.extMaxL1">Everything from Pro</li>
+            <li data-i18n="svc.extMaxL2">Clay bar paint decontamination</li>
+            <li data-i18n="svc.extMaxL3">Iron and tar deposit removal</li>
+            <li data-i18n="svc.extMaxL4">Spray sealant for 3+ months protection</li>
+            <li data-i18n="svc.extMaxL5">Deep wheel detail with dedicated brushes</li>
+            <li data-i18n="svc.extMaxL6">Plastic trim restoration and rain-repellent on glass</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">2 490</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interior -->
+      <div class="cards" data-panel="interior">
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--eco" data-i18n="badge.eco">Eco</span>
+            <h3 class="card__title" data-i18n="svc.intEcoT">Interior Eco</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.intEcoD">Quick reset for a tidy cabin — vacuum, dust, wipe.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.intEcoL1">Full vacuum (seats, carpets, mats)</li>
+            <li data-i18n="svc.intEcoL2">Surface dust removal</li>
+            <li data-i18n="svc.intEcoL3">Mats shaken out and brushed</li>
+            <li data-i18n="svc.intEcoL4">Inside glass quick-clean</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">690</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card__head">
+            <span class="badge badge--pro" data-i18n="badge.pro">Pro</span>
+            <h3 class="card__title" data-i18n="svc.intProT">Interior Pro</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.intProD">Deep clean for daily-driver cabins — every panel, every crevice.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.intProL1">Deep vacuum incl. seat tracks and crevices</li>
+            <li data-i18n="svc.intProL2">Dashboard and console cleaning + matte protectant</li>
+            <li data-i18n="svc.intProL3">Plastic panel and door card detail</li>
+            <li data-i18n="svc.intProL4">Surface cleaning of fabric or leather seats</li>
+            <li data-i18n="svc.intProL5">All inside glass and mirrors</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">1 690</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--primary btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--max" data-i18n="badge.max">Max</span>
+            <h3 class="card__title" data-i18n="svc.intMaxT">Interior Max</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.intMaxD">Full deep detail with extraction, leather feed and odor neutralization.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.intMaxL1">Everything from Pro</li>
+            <li data-i18n="svc.intMaxL2">Hot-water extraction of fabric or full leather conditioning</li>
+            <li data-i18n="svc.intMaxL3">Headliner and pillars cleaned</li>
+            <li data-i18n="svc.intMaxL4">A/C duct cleaning and ozone deodorization</li>
+            <li data-i18n="svc.intMaxL5">Leather edges, stitching, and seat rails detailed</li>
+            <li data-i18n="svc.intMaxL6">Plastic restoration on tired surfaces</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">2 990</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Combo -->
+      <div class="cards" data-panel="combo">
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--eco" data-i18n="badge.eco">Eco</span>
+            <h3 class="card__title" data-i18n="svc.cmbEcoT">Combo Eco</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.cmbEcoD">A fast inside-and-out refresh. Exterior Eco + Interior Eco.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.cmbEcoL1">Full Exterior Eco</li>
+            <li data-i18n="svc.cmbEcoL2">Full Interior Eco</li>
+            <li data-i18n="svc.cmbEcoL3">~10% saving vs. ordering separately</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">990</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card__head">
+            <span class="badge badge--pro" data-i18n="badge.pro">Pro</span>
+            <h3 class="card__title" data-i18n="svc.cmbProT">Combo Pro</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.cmbProD">Our most popular package: Exterior Pro + Interior Pro, end to end.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.cmbProL1">Full Exterior Pro</li>
+            <li data-i18n="svc.cmbProL2">Full Interior Pro</li>
+            <li data-i18n="svc.cmbProL3">Free wheel face deep-clean</li>
+            <li data-i18n="svc.cmbProL4">~15% saving vs. ordering separately</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">2 690</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--primary btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__head">
+            <span class="badge badge--max" data-i18n="badge.max">Max</span>
+            <h3 class="card__title" data-i18n="svc.cmbMaxT">Combo Max</h3>
+          </div>
+          <p class="card__desc" data-i18n="svc.cmbMaxD">Showroom-grade detail. Exterior Max + Interior Max + a glass coating sample.</p>
+          <ul class="card__list">
+            <li data-i18n="svc.cmbMaxL1">Full Exterior Max</li>
+            <li data-i18n="svc.cmbMaxL2">Full Interior Max</li>
+            <li data-i18n="svc.cmbMaxL3">Complimentary glass coating on the windshield</li>
+            <li data-i18n="svc.cmbMaxL4">Priority booking and follow-up wash voucher</li>
+          </ul>
+          <div class="card__foot">
+            <div class="price"><span class="price__from" data-i18n="price.from">From</span><span class="price__num">4 990</span><span class="price__cur">CZK</span></div>
+            <a href="#contact" class="btn btn--ghost btn--sm" data-i18n="cta.book">Book</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Add-ons -->
+      <div class="addons">
+        <h3 class="addons__title" data-i18n="addons.title">À la carte add-ons</h3>
+        <div class="addons__grid">
+          <div class="addon">
+            <div class="addon__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="16" cy="16" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M16 5v3"/><path d="M16 24v3"/><path d="M5 16h3"/><path d="M24 16h3"/></g></svg>
+            </div>
+            <h4 data-i18n="addon.wheelsT">Wheel-only deep clean</h4>
+            <p data-i18n="addon.wheelsD">Faces, barrels, lug nuts and tires — done with dedicated brushes and pH-balanced iron remover.</p>
+            <div class="addon__price">390 CZK</div>
+          </div>
+          <div class="addon">
+            <div class="addon__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><rect x="6" y="8" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 14h20" stroke="currentColor" stroke-width="1.6"/><path d="M11 19l3 2 7-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h4 data-i18n="addon.glassT">Glass ceramic coating</h4>
+            <p data-i18n="addon.glassD">Liquid-glass coating on the windshield and side windows. Water beads off, visibility stays clear in rain.</p>
+            <div class="addon__price">1 490 CZK</div>
+          </div>
+          <div class="addon">
+            <div class="addon__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 22 C 9 14, 14 8, 16 6 C 18 8, 23 14, 26 22 a 10 10 0 0 1 -20 0 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 20 C 11 17, 13 15, 15 15" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".7"/></svg>
+            </div>
+            <h4 data-i18n="addon.bodyT">Body ceramic coating</h4>
+            <p data-i18n="addon.bodyD">Multi-year ceramic protection on the paint. Hydrophobic finish, easier wash, deeper gloss.</p>
+            <div class="addon__price"><span data-i18n="price.from">From</span> 8 900 CZK</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALCULATOR ===== -->
+  <section class="section calculator" id="calculator">
+    <div class="container">
+      <div class="section__head">
+        <div class="eyebrow" data-i18n="calc.eyebrow">Travel calculator</div>
+        <h2 class="section__title" data-i18n="calc.title">Estimate your visit</h2>
+        <p class="section__sub" data-i18n="calc.sub">We come to you anywhere in the Czech Republic. The price below is for travel only — round trip, both directions included automatically.</p>
+      </div>
+
+      <div class="calc">
+        <div class="calc__form">
+          <label for="kmInput" class="calc__label" data-i18n="calc.label">One-way distance to your address (km)</label>
+          <div class="calc__input-row">
+            <input type="number" id="kmInput" class="calc__input" min="0" max="600" step="1" placeholder="e.g. 35" inputmode="numeric" />
+            <button class="btn btn--primary" id="kmCalc" data-i18n="calc.button">Calculate</button>
+          </div>
+          <div class="calc__rates">
+            <div class="calc__rate"><span data-i18n="calc.rate1">Up to 100 km (one-way)</span><strong>20 CZK / km</strong></div>
+            <div class="calc__rate"><span data-i18n="calc.rate2">Over 100 km (one-way)</span><strong>25 CZK / km</strong></div>
+          </div>
+        </div>
+
+        <div class="calc__result" id="calcResult" aria-live="polite">
+          <div class="calc__result-row"><span data-i18n="calc.oneWay">One-way</span><span id="rOne">— km</span></div>
+          <div class="calc__result-row"><span data-i18n="calc.round">Round trip</span><span id="rRound">— km</span></div>
+          <div class="calc__result-row"><span data-i18n="calc.rateUsed">Rate applied</span><span id="rRate">—</span></div>
+          <div class="calc__result-row calc__result-row--total"><span data-i18n="calc.total">Travel total</span><span id="rTotal">— CZK</span></div>
+          <p class="calc__note" data-i18n="calc.note">Travel fee is added on top of the chosen detailing service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOYALTY ===== -->
+  <section class="section loyalty" id="loyalty">
+    <div class="container">
+      <div class="section__head">
+        <div class="eyebrow" data-i18n="loy.eyebrow">Loyalty</div>
+        <h2 class="section__title" data-i18n="loy.title">We reward returning clients</h2>
+        <p class="section__sub" data-i18n="loy.sub">Every wash counts toward your next reward. No card to carry — we track it for you.</p>
+      </div>
+
+      <div class="loyalty__cards">
+        <div class="loy-card">
+          <div class="loy-card__pct">15%</div>
+          <h3 data-i18n="loy.card1T">Every 5th wash</h3>
+          <p data-i18n="loy.card1D">After four paid washes, your fifth visit gets a 15% discount automatically.</p>
+          <div class="dots">
+            <span class="dot is-on"></span>
+            <span class="dot is-on"></span>
+            <span class="dot is-on"></span>
+            <span class="dot is-on"></span>
+            <span class="dot dot--reward">−15%</span>
+          </div>
+        </div>
+        <div class="loy-card loy-card--featured">
+          <div class="loy-card__pct">30%</div>
+          <h3 data-i18n="loy.card2T">Every 10th wash</h3>
+          <p data-i18n="loy.card2D">Stay loyal and your tenth visit drops by 30% — our biggest thank-you.</p>
+          <div class="dots dots--ten">
+            <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+            <span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span><span class="dot is-on"></span>
+            <span class="dot dot--reward">−30%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section__head">
+        <div class="eyebrow" data-i18n="gal.eyebrow">Before / after</div>
+        <h2 class="section__title" data-i18n="gal.title">Real cars, real difference</h2>
+        <p class="section__sub" data-i18n="gal.sub">Drag the divider on each photo to compare. (Placeholders for now — real photos coming soon.)</p>
+      </div>
+
+      <div class="gallery__grid">
+        <!-- 4 placeholder before/after cards -->
+        <figure class="ba" data-ba>
+          <div class="ba__after"  data-ba-after  style="background:linear-gradient(135deg,#27313f,#0f1620);">
+            <span class="ba__label ba__label--right" data-i18n="gal.after">After</span>
+          </div>
+          <div class="ba__before" data-ba-before style="background:linear-gradient(135deg,#5b5044,#2a221b);">
+            <span class="ba__label ba__label--left" data-i18n="gal.before">Before</span>
+          </div>
+          <span class="ba__handle" data-ba-handle aria-label="Drag to compare"></span>
+          <figcaption data-i18n="gal.cap1">Sedan — Combo Pro</figcaption>
+        </figure>
+        <figure class="ba" data-ba>
+          <div class="ba__after"  data-ba-after  style="background:linear-gradient(135deg,#1f2a35,#0a1018);">
+            <span class="ba__label ba__label--right" data-i18n="gal.after">After</span>
+          </div>
+          <div class="ba__before" data-ba-before style="background:linear-gradient(135deg,#4a3f33,#2a221b);">
+            <span class="ba__label ba__label--left" data-i18n="gal.before">Before</span>
+          </div>
+          <span class="ba__handle" data-ba-handle aria-label="Drag to compare"></span>
+          <figcaption data-i18n="gal.cap2">SUV — Exterior Max</figcaption>
+        </figure>
+        <figure class="ba" data-ba>
+          <div class="ba__after"  data-ba-after  style="background:linear-gradient(135deg,#202c2a,#0a1413);">
+            <span class="ba__label ba__label--right" data-i18n="gal.after">After</span>
+          </div>
+          <div class="ba__before" data-ba-before style="background:linear-gradient(135deg,#534637,#251d15);">
+            <span class="ba__label ba__label--left" data-i18n="gal.before">Before</span>
+          </div>
+          <span class="ba__handle" data-ba-handle aria-label="Drag to compare"></span>
+          <figcaption data-i18n="gal.cap3">Coupe — Interior Max</figcaption>
+        </figure>
+        <figure class="ba" data-ba>
+          <div class="ba__after"  data-ba-after  style="background:linear-gradient(135deg,#2a2540,#11102a);">
+            <span class="ba__label ba__label--right" data-i18n="gal.after">After</span>
+          </div>
+          <div class="ba__before" data-ba-before style="background:linear-gradient(135deg,#56463f,#2b201c);">
+            <span class="ba__label ba__label--left" data-i18n="gal.before">Before</span>
+          </div>
+          <span class="ba__handle" data-ba-handle aria-label="Drag to compare"></span>
+          <figcaption data-i18n="gal.cap4">Hatchback — Combo Max</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <div class="eyebrow" data-i18n="faq.eyebrow">FAQ</div>
+        <h2 class="section__title" data-i18n="faq.title">Frequently asked questions</h2>
+      </div>
+
+      <div class="faq__list">
+        <details class="faq-item"><summary><span data-i18n="faq.q1">How long does each service take?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a1">Eco services take 30–60 minutes. Pro services take about 2–3 hours. Max-tier work usually runs half a day; exact time depends on car size and condition.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q2">Do I need to book in advance?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a2">Booking ahead is strongly recommended — we run on a tight schedule. Same-day visits are possible when slots open up.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q3">Can you come to my home or office?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a3">Yes. Mobile detailing is part of our offer across all five cities. We'll bring the equipment; you'll just need water (preferable) and electricity (mandatory).</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q4">What chemistry and tools do you use?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a4">pH-neutral shampoos, dedicated wheel chemistry, microfiber-only contact, and the two-bucket method as standard. We pick products based on the surface — leather, fabric, paint, glass, plastic.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q5">Are you safe on premium paint, ceramic coatings, PPF?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a5">Yes. We own and drive premium cars ourselves. We use coating- and PPF-safe shampoos, and we never use rotary brushes or alkaline cleaners on protected paint.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q6">How does the loyalty program work?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a6">Every fifth visit gets you a 15% discount. Every tenth visit gets you 30%. We track your visits in our system — no card to carry, no app to install.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q7">How is the travel fee calculated?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a7">It's 20 CZK per km up to 100 km one-way, and 25 CZK per km if it's over 100 km. We always charge for the round trip — both directions are included in the calculator above.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q8">Do you work in winter or in the rain?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a8">Indoor work runs year-round. Outdoor mobile work depends on temperature and weather — we'll reschedule for free if conditions would compromise the result.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q9">What payment methods do you accept?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a9">Card, contactless (Apple Pay / Google Pay), bank transfer (QR), and cash. Invoices for company cars are issued on request.</p></div></details>
+        <details class="faq-item"><summary><span data-i18n="faq.q10">What if I'm not satisfied with the result?</span><span class="faq-item__icon"></span></summary><div class="faq-item__body"><p data-i18n="faq.a10">Tell us before you leave or within 24 hours. We'll redo whatever we missed at no extra cost — that's the point of doing this by hand.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <div class="eyebrow" data-i18n="contact.eyebrow">Contact</div>
+        <h2 class="section__title" data-i18n="contact.title">Come by, or have us come to you</h2>
+
+        <div class="contact__row">
+          <div class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 22s7-7.5 7-13a7 7 0 1 0 -14 0 c 0 5.5 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div>
+            <div class="contact__label" data-i18n="contact.address">Main address</div>
+            <div class="contact__value" id="addressText">Václavské náměstí 1, 110 00 Praha 1</div>
+            <button class="btn btn--ghost btn--sm" id="copyAddress" data-i18n="contact.copy">Copy address</button>
+            <span class="contact__copied" id="copyToast" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="contact__row">
+          <div class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1 -2 2 A 16 16 0 0 1 3 6 a 2 2 0 0 1 2 -2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="contact__label" data-i18n="contact.phone">Phone</div>
+            <a class="contact__value" href="tel:+420000000000">+420 000 000 000</a>
+          </div>
+        </div>
+
+        <div class="contact__row">
+          <div class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="contact__label" data-i18n="contact.email">Email</div>
+            <a class="contact__value" href="mailto:hello@delicatedetailing.cz">hello@delicatedetailing.cz</a>
+          </div>
+        </div>
+
+        <div class="contact__socials">
+          <div class="contact__label" data-i18n="contact.follow">Follow us</div>
+          <div class="socials">
+            <a href="#" class="social" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h2V5h-2.5C12 5 11 6 11 7.5V10H9v3h2v8h3v-8h2.2l.3-3H14V8z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="WhatsApp" title="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.6-4.5A8 8 0 1 1 9 19l-5 1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 9c0 4 3 6 6 6 1 0 1.5-.5 1.5-1.2v-1l-2-1-1 1c-1.4-.5-2-1.2-2.5-2.5l1-1-1-2h-1C9.5 7.5 9 8 9 9z" fill="currentColor"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="Telegram" title="Telegram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2 11l6 2 2 6 3-4 5 4 3-15z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="contact__cta">
+        <h3 data-i18n="contact.ctaT">Ready to book?</h3>
+        <p data-i18n="contact.ctaD">Tell us your car, your city, and the package — we'll confirm a slot the same day.</p>
+        <a href="tel:+420000000000" class="btn btn--primary btn--lg" data-i18n="contact.call">Call us</a>
+        <a href="mailto:hello@delicatedetailing.cz" class="btn btn--ghost btn--lg" data-i18n="contact.write">Write us</a>
+        <div class="contact__hours">
+          <div class="contact__label" data-i18n="contact.hours">Working hours</div>
+          <ul>
+            <li><span data-i18n="contact.weekdays">Mon–Fri</span><span>08:00 — 20:00</span></li>
+            <li><span data-i18n="contact.sat">Saturday</span><span>09:00 — 18:00</span></li>
+            <li><span data-i18n="contact.sun">Sunday</span><span data-i18n="contact.byApp">By appointment</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#home" class="logo">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 2 C 9 11, 5 17, 5 22 a 11 11 0 0 0 22 0 C 27 17, 23 11, 16 2 Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M11 18 C 11 14, 13 12, 16 12" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+          </svg>
+          <span class="logo__text">
+            <span class="logo__primary">Delicate</span>
+            <span class="logo__secondary">Detailing</span>
+          </span>
+        </a>
+        <p class="footer__tag" data-i18n="footer.tag">Premium hand-finished detailing across the Czech Republic.</p>
+      </div>
+      <div class="footer__col">
+        <h4 data-i18n="footer.linksT">Site</h4>
+        <ul>
+          <li><a href="#about"      data-i18n="nav.about">About</a></li>
+          <li><a href="#services"   data-i18n="nav.services">Services</a></li>
+          <li><a href="#calculator" data-i18n="nav.calculator">Calculator</a></li>
+          <li><a href="#loyalty"    data-i18n="nav.loyalty">Loyalty</a></li>
+          <li><a href="#faq"        data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 data-i18n="footer.citiesT">Cities</h4>
+        <ul>
+          <li>Praha</li><li>Brno</li><li>Liberec</li><li>Plzeň</li><li>České Budějovice</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 data-i18n="footer.contactT">Contact</h4>
+        <ul>
+          <li>Václavské náměstí 1, Praha</li>
+          <li><a href="tel:+420000000000">+420 000 000 000</a></li>
+          <li><a href="mailto:hello@delicatedetailing.cz">hello@delicatedetailing.cz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Delicate Detailing</span>
+      <span data-i18n="footer.rights">All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
